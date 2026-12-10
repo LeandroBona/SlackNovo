@@ -108,7 +108,7 @@
         {{ $produtos->links('pagination::bootstrap-5') }}
     </div>
 
-    <a class="whatsapp-float" target="_blank" href="https://wa.me/5511999999999" aria-label="Falar no WhatsApp">
+    <a class="whatsapp-float" target="_blank" href="https://wa.me/47988464115"  aria-label="Falar no WhatsApp">
         <i class="bi bi-whatsapp"></i>
     </a>
 @endsection
@@ -123,15 +123,14 @@
             </div>
             <div class="col-md-4">
                 <h6 class="fw-bold">Localização e Contato</h6>
-                <p class="mb-0 small">Rua Exemplo, 100 - Centro<br>São Paulo - SP<br>(11) 99999-9999</p>
+                <p class="mb-0 small">Rua Juventino Haas Peters, s/n, Bela Vista do Sul,<br>Mafra - SC<br>(47)988464115</p>
             </div>
             <div class="col-md-4">
                 <h6 class="fw-bold">Redes Sociais</h6>
                 <div class="d-flex gap-3">
-                    <a href="#" class="text-white" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                    <a href="#" class="text-white" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                    <a href="#" class="text-white" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                    <a href="https://www.instagram.com/slacknovobrecho?igsh=bGVyZmdueWE2aWFo" class="text-white" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
                 </div>
+            </div>
             </div>
         </div>
         </div>
